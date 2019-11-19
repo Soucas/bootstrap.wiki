@@ -1,0 +1,9 @@
+<small class="text-muted"> se te pone la letra mas pequeña y gris
+class="nav-link"te pone un cuadrado en el link
+<div class="container"> Para colocar cosas
+class="btn btn-info"Te pone el botón diferente
+class="btn btn-info" Igual que el anterior
+<table class="table table-striped"> Para que tenga rayas la tabla
+ <div class="jumbotron"> pone un cuadro gris
+class="nav-item">
+class="btn btn-outline-dark"cambia un boton
